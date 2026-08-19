@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#030305"
+    >
+
+    <title>For Elinee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     ROTATE SCREEN
+===================================================== -->
+
+<div id="rotateScreen">
+
+    <div class="rotateBox">
+
+        <div class="rotatePhone">
+            <div></div>
+        </div>
+
+        <p class="rotateLabel">
+            A LITTLE NOTE
+        </p>
+
+        <h2>
+            Turn your phone sideways
+        </h2>
+
+        <p>
+            This little world was made
+            to be experienced in landscape.
+        </p>
+
+        <div class="rotateArrow">
+            ↻
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<audio
+    id="introMusic"
+    preload="auto"
+>
+
+    <source
+        src="music/heaven-can-wait.mp3"
+        type="audio/mpeg"
+    >
+
+</audio>
+
+
+<audio
+    id="finalMusic"
+    preload="auto"
+>
+
+    <source
+        src="music/pluto-projector.mp3"
+        type="audio/mpeg"
+    >
+
+</audio>
+
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<div class="background">
+
+    <div class="redGlow"></div>
+
+    <div class="blueGlow"></div>
+
+    <div class="centerGlow"></div>
+
+</div>
+
+
+<canvas id="particles"></canvas>
+
+
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
+
+<nav id="nav">
+
+    <div class="navLogo">
+        E
+    </div>
+
+    <div class="navTitle">
+        FOR ELINEE
+    </div>
+
+    <div class="navLine"></div>
+
+    <div
+        id="navNumber"
+        class="navNumber"
+    >
+        01
+    </div>
+
+</nav>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    id="hero"
+    class="section hero"
+>
+
+    <div class="heroRing ringOne"></div>
+
+    <div class="heroRing ringTwo"></div>
+
+
+    <div class="heroSymbol">
+
+        <span>✦</span>
+
+    </div>
+
+
+    <p class="label heroLabel">
+        A LITTLE WORLD
+        MADE FOR YOU
+    </p>
+
+
+    <h1 class="heroTitle">
+
+        FOR
+
+        <span>
+            ELINEE
+        </span>
+
+    </h1>
+
+
+    <p class="heroDescription">
+
+        I wanted to make you something
+        a little different.
+
+    </p>
+
+
+    <button
+        id="begin"
+        class="luxuryButton"
+    >
+
+        <span>
+            BEGIN
+        </span>
+
+        <b>
+            →
+        </b>
+
+    </button>
+
+
+    <div class="scrollHint">
+
+        <span>
+            SCROLL TO ENTER
+        </span>
+
+        <i></i>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section
+    id="intro"
+    class="section intro"
+>
+
+    <div class="sectionNumber">
+        01
+    </div>
+
+
+    <div class="sectionContent">
+
+        <p class="label">
+            THE BEGINNING
+        </p>
+
+
+        <h2>
+            We haven't known
+            each other forever.
+        </h2>
+
+
+        <div class="gradientLine"></div>
+
+
+        <p class="highlightText">
+            And maybe that's what
+            makes this so special.
+        </p>
+
+
+        <p class="paragraph">
+
+            Our story is still new.
+
+            <br><br>
+
+            We're still learning about each other,
+            still discovering little things,
+            still creating moments that didn't
+            exist before we met.
+
+            <br><br>
+
+            But somewhere along the way,
+            you became someone I genuinely
+            care about.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     THREE COLORS
+===================================================== -->
+
+<section
+    id="colors"
+    class="section colors"
+>
+
+    <div class="sectionNumber">
+        02
+    </div>
+
+
+    <div class="sectionContent centered">
+
+        <p class="label">
+            YOUR COLORS
+        </p>
+
+
+        <h2>
+            Three colors.
+        </h2>
+
+
+        <p class="paragraph centerParagraph">
+
+            The three colors you love.
+
+        </p>
+
+
+        <div class="colorGrid">
+
+
+            <div class="colorCard redCard">
+
+                <div class="colorOrb"></div>
+
+                <div class="colorNumber">
+                    01
+                </div>
+
+                <h3>
+                    RED
+                </h3>
+
+                <p>
+                    Passion
+                </p>
+
+            </div>
+
+
+            <div class="colorCard blackCard">
+
+                <div class="colorOrb"></div>
+
+                <div class="colorNumber">
+                    02
+                </div>
+
+                <h3>
+                    BLACK
+                </h3>
+
+                <p>
+                    Mystery
+                </p>
+
+            </div>
+
+
+            <div class="colorCard blueCard">
+
+                <div class="colorOrb"></div>
+
+                <div class="colorNumber">
+                    03
+                </div>
+
+                <h3>
+                    ROYAL BLUE
+                </h3>
+
+                <p>
+                    Elegance
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     ELINEE
+===================================================== -->
+
+<section
+    id="about"
+    class="section about"
+>
+
+    <div class="sectionNumber">
+        03
+    </div>
+
+
+    <div class="sectionContent">
+
+        <p class="label">
+            ABOUT YOU
+        </p>
+
+
+        <h2>
+            What makes you,
+            you.
+        </h2>
+
+
+        <div class="aboutGrid">
+
+
+            <article class="glassCard">
+
+                <span class="cardNumber">
+                    01
+                </span>
+
+                <div class="cardIcon">
+                    ✦
+                </div>
+
+                <h3>
+                    Your energy
+                </h3>
+
+                <p>
+                    There is something about
+                    the way you are that makes
+                    talking to you feel different.
+                </p>
+
+            </article>
+
+
+            <article class="glassCard">
+
+                <span class="cardNumber">
+                    02
+                </span>
+
+                <div class="cardIcon">
+                    ♡
+                </div>
+
+                <h3>
+                    Your presence
+                </h3>
+
+                <p>
+                    Even from far away,
+                    you can make ordinary
+                    moments feel special.
+                </p>
+
+            </article>
+
+
+            <article class="glassCard">
+
+                <span class="cardNumber">
+                    03
+                </span>
+
+                <div class="cardIcon">
+                    ∞
+                </div>
+
+                <h3>
+                    Simply you
+                </h3>
+
+                <p>
+                    I could write about you
+                    for hours and still feel
+                    like I missed something.
+                </p>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     STORY
+===================================================== -->
+
+<section
+    id="story"
+    class="section story"
+>
+
+    <div class="sectionNumber">
+        04
+    </div>
+
+
+    <div class="sectionContent">
+
+        <p class="label">
+            OUR LITTLE STORY
+        </p>
+
+
+        <h2>
+            Still being written.
+        </h2>
+
+
+        <div class="timeline">
+
+
+            <div class="timelineItem">
+
+                <div class="timelineDot">
+                    01
+                </div>
+
+                <div class="timelineText">
+
+                    <span>
+                        THE BEGINNING
+                    </span>
+
+                    <h3>
+                        We met.
+                    </h3>
+
+                    <p>
+                        Two people who didn't know
+                        what this beginning would
+                        eventually become.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timelineItem">
+
+                <div class="timelineDot">
+                    02
+                </div>
+
+                <div class="timelineText">
+
+                    <span>
+                        THE MOMENTS
+                    </span>
+
+                    <h3>
+                        We talked.
+                    </h3>
+
+                    <p>
+                        Conversations became moments
+                        I started looking forward to.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timelineItem">
+
+                <div class="timelineDot">
+                    03
+                </div>
+
+                <div class="timelineText">
+
+                    <span>
+                        SOMEWHERE ALONG THE WAY
+                    </span>
+
+                    <h3>
+                        You mattered.
+                    </h3>
+
+                    <p>
+                        Without realizing it,
+                        I started caring about you
+                        more and more.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="timelineItem">
+
+                <div class="timelineDot">
+                    04
+                </div>
+
+                <div class="timelineText">
+
+                    <span>
+                        RIGHT NOW
+                    </span>
+
+                    <h3>
+                        This.
+                    </h3>
+
+                    <p>
+                        Me making this little world
+                        just to ask you something.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     DISTANCE
+===================================================== -->
+
+<section
+    id="distance"
+    class="section distance"
+>
+
+    <div class="sectionNumber">
+        05
+    </div>
+
+
+    <div class="distanceVisual">
+
+        <div class="orbit orbitA"></div>
+
+        <div class="orbit orbitB"></div>
+
+
+        <div class="distancePoint pointMe">
+
+            <span>
+                ME
+            </span>
+
+        </div>
+
+
+        <div class="distancePoint pointYou">
+
+            <span>
+                YOU
+            </span>
+
+        </div>
+
+
+        <div class="distanceConnection"></div>
+
+    </div>
+
+
+    <div class="distanceContent">
+
+        <p class="label">
+            EVEN WITH THE DISTANCE
+        </p>
+
+
+        <h2>
+            Far doesn't mean
+            forgotten.
+        </h2>
+
+
+        <p class="paragraph">
+
+            There may be miles between us.
+
+            <br><br>
+
+            Maybe we can't simply walk outside
+            and meet each other whenever we want.
+
+            <br><br>
+
+            But that doesn't make the moments
+            we share any less meaningful to me.
+
+        </p>
+
+
+        <div class="quote">
+
+            “Some people feel close,
+            even from far away.”
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PAUSE
+===================================================== -->
+
+<section
+    id="pause"
+    class="section pause"
+>
+
+    <div class="stars">
+        ✦　✧　✦　✧　✦
+    </div>
+
+
+    <p class="label">
+        ONE MORE THING
+    </p>
+
+
+    <h2>
+        I should probably
+        stop talking.
+    </h2>
+
+
+    <p class="pauseText">
+        Because there is something
+        I've been wanting to ask you.
+    </p>
+
+
+    <div class="downArrow">
+        ↓
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     QUESTION
+===================================================== -->
+
+<section
+    id="question"
+    class="section question"
+>
+
+    <div class="questionBackground"></div>
+
+
+    <p class="label">
+        ELINEE
+    </p>
+
+
+    <h2>
+        I have one question
+        for you.
+    </h2>
+
+
+    <div class="questionLine"></div>
+
+
+    <div class="bigQuestion">
+
+        Will you be
+
+        <span>
+            my girlfriend?
+        </span>
+
+    </div>
+
+
+    <div class="questionHeart">
+        ♡
+    </div>
+
+
+    <p class="noPressure">
+        No pressure. Just an honest question
+        from an honest heart.
+    </p>
+
+</section>
+
+
+<!-- =====================================================
+     LETTER
+===================================================== -->
+
+<section
+    id="letter"
+    class="section letterSection"
+>
+
+    <div class="sectionNumber">
+        06
+    </div>
+
+
+    <div class="letterContainer">
+
+        <p class="label">
+            ONE LAST THING
+        </p>
+
+
+        <h2>
+            A letter
+            for you.
+        </h2>
+
+
+        <div class="letterPaper">
+
+
+            <p class="dear">
+                Elinee,
+            </p>
+
+
+            <p>
+
+                I don't know if there is a perfect
+                way to explain everything I feel,
+                but I want to try.
+
+            </p>
+
+
+            <p>
+
+                We haven't known each other forever.
+                Our story is still young, and there
+                are still so many things we have to
+                discover about each other.
+
+            </p>
+
+
+            <p>
+
+                But somehow, you became someone
+                I genuinely care about.
+
+            </p>
+
+
+            <p>
+
+                I love the little moments.
+                The conversations.
+                The laughs.
+                The feeling of having someone
+                I actually look forward to talking to.
+
+            </p>
+
+
+            <p>
+
+                And yes, there is distance between us.
+
+                Sometimes I wish it wasn't there.
+
+            </p>
+
+
+            <p>
+
+                But even with that distance,
+                you still managed to become
+                important to me.
+
+            </p>
+
+
+            <p>
+
+                I don't know exactly where
+                this story will take us.
+
+            </p>
+
+
+            <p>
+
+                But if you want to...
+
+                I'd love to discover it with you.
+
+            </p>
+
+
+            <p class="signature">
+                — Rayan
+            </p>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FINAL
+===================================================== -->
+
+<section
+    id="final"
+    class="section final"
+>
+
+    <div class="finalGlow"></div>
+
+
+    <p class="label">
+        THE END?
+    </p>
+
+
+    <h2>
+        Maybe not.
+    </h2>
+
+
+    <div class="finalStar">
+        ✦
+    </div>
+
+
+    <p class="finalText">
+
+        Maybe this is simply
+        where our next chapter begins.
+
+    </p>
+
+
+    <div class="finalNames">
+
+        <span>
+            RAYAN
+        </span>
+
+        <b>
+            ×
+        </b>
+
+        <span>
+            ELINEE
+        </span>
+
+    </div>
+
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footerLogo">
+        E
+    </div>
+
+
+    <p>
+        MADE WITH LOVE
+    </p>
+
+
+    <span>
+        FOR ELINEE
+    </span>
+
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+
+</html>
